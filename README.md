@@ -69,7 +69,7 @@ https://github.com/dangyulee/petform
 - 소개: **BDAI 학회원 - 가게 제휴 서비스**
 - 팀 구성: 6명(디자인 1, 프론트엔드 2, 백엔드 3)
 - 기술: `Spring Boot 3.5.14` `Kotlin 2.3.21` `JPA` `MySQL` `Terraform`
-- 아키텍처: `Hexagonal Architecture` | `Muti-module`
+- 아키텍처: `Hexagonal Architecture` | `Multi-module`
 - 담당:
     - 기획 및 백엔드
     - Member 모듈 담당
